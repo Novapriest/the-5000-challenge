@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07182d">
+  <meta name="description" content="Join The 5,000 Challenge. Help build a community of 5,000 genuine Facebook followers in 24 hours.">
+  <title>The 5,000 Challenge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="The 5,000 Challenge home">
+      <span class="brand-mark">5K</span>
+      <span>THE <b>5,000</b> CHALLENGE</span>
+    </a>
+    <a class="top-link" href="#how-it-works">How it works <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero glass">
+      <div class="eyebrow"><span class="pulse"></span> A COMMUNITY CHALLENGE</div>
+      <h1>5,000 FOLLOWERS.<br><span>24 HOURS.</span><br>ONE MOVEMENT.</h1>
+      <p class="hero-copy">One follow starts it. One share spreads it. Help us see how far a community can go when people move together.</p>
+      <div class="target-panel">
+        <div class="target-top">
+          <span class="muted-label">THE GOAL</span>
+          <span class="goal-pill">TARGET · 5,000</span>
+        </div>
+        <div class="big-number">5,000</div>
+        <div class="progress-track"><div class="progress-fill"></div></div>
+        <div class="progress-caption"><span>Our next milestone</span><span>5,000 genuine followers</span></div>
+        <p class="verification-note">Follower totals are verified on Facebook and updated separately. Website visits are not counted as followers.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://www.facebook.com/bertuskriel85" target="_blank" rel="noopener noreferrer" id="follow-button">FOLLOW ALBERTUS ON FACEBOOK <span>↗</span></a>
+        <button class="button button-secondary" id="share-button">SHARE THE CHALLENGE <span>＋</span></button>
+      </div>
+      <div class="social-proof"><span class="avatars"><i>A</i><i>5K</i><i>+</i></span><span>Invite your friends to join the movement.</span></div>
+    </section>
+
+    <section class="stats-grid" aria-label="Campaign activity">
+      <article class="stat-card glass">
+        <span class="stat-icon">◎</span>
+        <span class="stat-label">CAMPAIGN VISITS</span>
+        <strong id="visit-count">—</strong>
+        <small>People who opened this page</small>
+      </article>
+      <article class="stat-card glass">
+        <span class="stat-icon">↗</span>
+        <span class="stat-label">REFERRAL VISITS</span>
+        <strong id="referral-count">—</strong>
+        <small>Visits through shared links</small>
+      </article>
+      <article class="stat-card glass">
+        <span class="stat-icon">⌁</span>
+        <span class="stat-label">YOUR SHARE LINK</span>
+        <strong class="share-status" id="share-status">READY</strong>
+        <small>Copy it and invite your circle</small>
+      </article>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="section-heading">
+        <span class="section-kicker">SIMPLE. SOCIAL. REAL.</span>
+        <h2>How to join the movement</h2>
+        <p>No tricks. No bought followers. Just people choosing to support and share.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card glass"><span class="step-number">01</span><div class="step-symbol">＋</div><h3>Follow</h3><p>Visit Albertus's Facebook profile and follow if you want to be part of the community.</p></article>
+        <article class="step-card glass"><span class="step-number">02</span><div class="step-symbol">↗</div><h3>Share</h3><p>Share the challenge with your friends on Facebook or WhatsApp.</p></article>
+        <article class="step-card glass"><span class="step-number">03</span><div class="step-symbol">∞</div><h3>Invite</h3><p>Use your personal link so we can count visits that come from your invitation.</p></article>
+      </div>
+    </section>
+
+    <section class="invite-panel glass">
+      <div>
+        <span class="section-kicker">YOUR INVITATION, YOUR LINK</span>
+        <h2>Bring someone<br>along.</h2>
+        <p>Copy your personal campaign link and send it to your friends, family and community.</p>
+      </div>
+      <div class="link-box">
+        <label for="referral-link">YOUR PERSONAL LINK</label>
+        <div class="link-control"><input id="referral-link" type="text" readonly value="Preparing your link…"><button id="copy-button" aria-label="Copy referral link">COPY</button></div>
+        <div class="share-row">
+          <button class="share-chip" id="whatsapp-button">WhatsApp ↗</button>
+          <button class="share-chip" id="facebook-share-button">Facebook ↗</button>
+        </div>
+        <p class="small-note" id="copy-feedback" aria-live="polite">Your link tracks campaign visits, not Facebook follows.</p>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-orb">5K</div>
+      <span class="section-kicker">THE 5,000 CHALLENGE</span>
+      <h2>Let's make this<br><span>one to remember.</span></h2>
+      <a class="button button-primary" href="https://www.facebook.com/bertuskriel85" target="_blank" rel="noopener noreferrer">VISIT THE FACEBOOK PROFILE ↗</a>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> The 5,000 Challenge</span><span>Built for genuine community growth.</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
